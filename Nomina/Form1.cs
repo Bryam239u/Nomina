@@ -10,11 +10,19 @@ using System.Windows.Forms;
 
 namespace Nomina
 {
-    public partial class Form1 : Form
+    public partial class FRMNomina : Form
     {
-        public Form1()
+        public FRMNomina()
         {
             InitializeComponent();
+        }
+
+        private void guardarToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if(openFileDialog1.ShowDialog() == DialogResult.OK)
+            {
+
+            }
         }
     }
 }
